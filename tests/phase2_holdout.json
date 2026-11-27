@@ -1,0 +1,784 @@
+[
+  {
+    "question": "Explain Recruitment.",
+    "sources": [
+      "https://iryax.com/recruitment"
+    ],
+    "chunks": [
+      "511fd2a3d285-4f04a2db88-0"
+    ],
+    "facts": [
+      "applicants|candidates|jobs|job listings|job postings|hiring",
+      "manage|manages|track|tracks|organize|organizes|hire|hires|source|screen|streamline|pipeline"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What does the recruitment platform cover from start to finish?",
+    "sources": [
+      "https://iryax.com/recruitment"
+    ],
+    "chunks": [
+      "511fd2a3d285-4f04a2db88-0"
+    ],
+    "facts": [
+      "job postings|job listings",
+      "contract signatures|signed contracts"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Give me a brief overview of the Iryax hiring product.",
+    "sources": [
+      "https://iryax.com/recruitment"
+    ],
+    "chunks": [
+      "511fd2a3d285-4f04a2db88-0"
+    ],
+    "facts": [
+      "applicants|candidates|jobs|job listings|job postings|hiring",
+      "manage|manages|track|tracks|organize|organizes|hire|hires|source|screen|streamline|pipeline"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "How does Recruitment organize candidates?",
+    "sources": [
+      "https://iryax.com/recruitment"
+    ],
+    "chunks": [
+      "511fd2a3d285-4f04a2db88-2"
+    ],
+    "facts": [
+      "candidates|applicants",
+      "stages|pipeline",
+      "drag and drop|dragging|automated actions|automatic"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What features help move applicants through Recruitment?",
+    "sources": [
+      "https://iryax.com/recruitment"
+    ],
+    "chunks": [
+      "511fd2a3d285-4f04a2db88-2"
+    ],
+    "facts": [
+      "candidates|applicants",
+      "stages|pipeline",
+      "drag and drop|dragging|automated actions|automatic"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Can I rearrange candidates in the hiring pipeline?",
+    "sources": [
+      "https://iryax.com/recruitment"
+    ],
+    "chunks": [
+      "511fd2a3d285-4f04a2db88-2"
+    ],
+    "facts": [
+      "drag and drop|drag-and-drop|dragging|automatically move|automated actions"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "How does Payroll work?",
+    "sources": [
+      "https://iryax.com/attendance"
+    ],
+    "chunks": [
+      "2e5c2655687d-dcb048940e-13"
+    ],
+    "facts": [
+      "approved timesheets",
+      "payroll|pay"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What does one-click payroll use to calculate pay?",
+    "sources": [
+      "https://iryax.com/attendance"
+    ],
+    "chunks": [
+      "2e5c2655687d-dcb048940e-13"
+    ],
+    "facts": [
+      "approved timesheets"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What calculations and outputs does Iryax Payroll handle?",
+    "sources": [
+      "https://iryax.com/attendance"
+    ],
+    "chunks": [
+      "2e5c2655687d-dcb048940e-13"
+    ],
+    "facts": [
+      "calculations|calculate|calculates",
+      "deductions|tax|taxes",
+      "reporting|reports|payslips"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "How does Iryax Attendance track working hours?",
+    "sources": [
+      "https://iryax.com/attendance"
+    ],
+    "chunks": [
+      "2e5c2655687d-dcb048940e-11"
+    ],
+    "facts": [
+      "clock in|clock-in|check in|check-in",
+      "clock out|clock-out|check out|check-out"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What options do employees have to clock in and out?",
+    "sources": [
+      "https://iryax.com/attendance"
+    ],
+    "chunks": [
+      "2e5c2655687d-dcb048940e-11"
+    ],
+    "facts": [
+      "clock in|clock-in|check in|check-in",
+      "clock out|clock-out|check out|check-out",
+      "mobile"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Summarize Iryax time tracking.",
+    "sources": [
+      "https://iryax.com/attendance"
+    ],
+    "chunks": [
+      "2e5c2655687d-dcb048940e-11"
+    ],
+    "facts": [
+      "clock in|check in",
+      "clock out|check out",
+      "mobile"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What are Medical Camps in the context of Iryax products?",
+    "sources": [
+      "https://iryax.com/camp"
+    ],
+    "chunks": [
+      "fc9e1bc26497-e015241442-2"
+    ],
+    "facts": [
+      "medical camps",
+      "create|manage|organize|organise|schedule|register",
+      "system|software|tool|helps|lets|platform"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What can I set up when creating a camp?",
+    "sources": [
+      "https://iryax.com/camp"
+    ],
+    "chunks": [
+      "fc9e1bc26497-e015241442-2"
+    ],
+    "facts": [
+      "locations",
+      "schedules|scheduling",
+      "specialties",
+      "volunteers"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Which camp logistics does the Medical Camps tool handle?",
+    "sources": [
+      "https://iryax.com/camp"
+    ],
+    "chunks": [
+      "fc9e1bc26497-e015241442-2"
+    ],
+    "facts": [
+      "locations",
+      "schedules|scheduling",
+      "specialties",
+      "volunteers"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "How does Medical Camps coordinate volunteers?",
+    "sources": [
+      "https://iryax.com/camp"
+    ],
+    "chunks": [
+      "fc9e1bc26497-e015241442-3"
+    ],
+    "facts": [
+      "volunteers",
+      "availability",
+      "specializations|specialties",
+      "assignments"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Which details about volunteer assignments can organizers track?",
+    "sources": [
+      "https://iryax.com/camp"
+    ],
+    "chunks": [
+      "fc9e1bc26497-e015241442-3"
+    ],
+    "facts": [
+      "availability",
+      "assignments"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Describe the volunteer management features of the camp product.",
+    "sources": [
+      "https://iryax.com/camp"
+    ],
+    "chunks": [
+      "fc9e1bc26497-e015241442-3"
+    ],
+    "facts": [
+      "volunteers",
+      "availability",
+      "specializations|specialties",
+      "assignments"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What patient records can Medical Camps maintain?",
+    "sources": [
+      "https://iryax.com/camp"
+    ],
+    "chunks": [
+      "fc9e1bc26497-e015241442-4"
+    ],
+    "facts": [
+      "register|registration",
+      "vitals|vital stats",
+      "medical history",
+      "reports"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Can I track vital statistics and health history in Medical Camps?",
+    "sources": [
+      "https://iryax.com/camp"
+    ],
+    "chunks": [
+      "fc9e1bc26497-e015241442-4"
+    ],
+    "facts": [
+      "register|registration",
+      "vitals|vital stats",
+      "medical history",
+      "reports"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Explain the patient registration tools in Medical Camps.",
+    "sources": [
+      "https://iryax.com/camp"
+    ],
+    "chunks": [
+      "fc9e1bc26497-e015241442-4"
+    ],
+    "facts": [
+      "register|registration",
+      "vitals|vital stats|medical history"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Explain the reservation pipeline in Coworking Space.",
+    "sources": [
+      "https://iryax.com/workspace"
+    ],
+    "chunks": [
+      "2b8523cd41cc-c45487ce79-1"
+    ],
+    "facts": [
+      "room|workspace",
+      "reservations|bookings",
+      "check-in|check in",
+      "scheduled|schedules"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "How does Iryax Workspace track room usage?",
+    "sources": [
+      "https://iryax.com/workspace"
+    ],
+    "chunks": [
+      "2b8523cd41cc-c45487ce79-1"
+    ],
+    "facts": [
+      "room|workspace",
+      "reservations|bookings",
+      "check-in|check in",
+      "scheduled|schedules"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What events automatically move workspace bookings?",
+    "sources": [
+      "https://iryax.com/workspace"
+    ],
+    "chunks": [
+      "2b8523cd41cc-c45487ce79-1"
+    ],
+    "facts": [
+      "room|workspace",
+      "reservations|bookings",
+      "check-in|check in",
+      "scheduled|schedules"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What does Iryax Task Management let project leads do?",
+    "sources": [
+      "https://iryax.com/task-management"
+    ],
+    "chunks": [
+      "dfd54945010d-e1d6c92b3b-11"
+    ],
+    "facts": [
+      "tasks",
+      "owners|assignees",
+      "priorities"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "How can I organize tasks using Iryax?",
+    "sources": [
+      "https://iryax.com/task-management"
+    ],
+    "chunks": [
+      "dfd54945010d-e1d6c92b3b-11"
+    ],
+    "facts": [
+      "tasks",
+      "owners|assignees",
+      "priorities"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Summarize the task planning features.",
+    "sources": [
+      "https://iryax.com/task-management"
+    ],
+    "chunks": [
+      "dfd54945010d-e1d6c92b3b-11"
+    ],
+    "facts": [
+      "tasks",
+      "owners|assignees",
+      "priorities"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What is OP Management?",
+    "sources": [
+      "https://iryax.com/op-management"
+    ],
+    "chunks": [
+      "ca0a17a761b2-e7f4ee764c-0"
+    ],
+    "facts": [
+      "outpatient",
+      "tokens",
+      "bookings|booking",
+      "slots|slot availability"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What scheduling functions does the Iryax outpatient system support?",
+    "sources": [
+      "https://iryax.com/op-management"
+    ],
+    "chunks": [
+      "ca0a17a761b2-e7f4ee764c-0"
+    ],
+    "facts": [
+      "outpatient",
+      "tokens",
+      "bookings|booking",
+      "slots|slot availability"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Explain the outpatient workflow tools from Iryax.",
+    "sources": [
+      "https://iryax.com/op-management"
+    ],
+    "chunks": [
+      "ca0a17a761b2-e7f4ee764c-0"
+    ],
+    "facts": [
+      "outpatient",
+      "tokens",
+      "bookings|booking",
+      "slots|slot availability"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "How do I sign in across Iryax products?",
+    "sources": [
+      "https://iryax.com/how-it-works"
+    ],
+    "chunks": [
+      "a1856def6698-57c0b2489e-0"
+    ],
+    "facts": [
+      "authentication|sign-in|log in|login",
+      "unified|single|one"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Do I need separate Iryax logins for each tool?",
+    "sources": [
+      "https://iryax.com/how-it-works"
+    ],
+    "chunks": [
+      "a1856def6698-57c0b2489e-0"
+    ],
+    "facts": [
+      "authentication|sign-in|log in|login",
+      "unified|single|one"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Explain Iryax’s login model.",
+    "sources": [
+      "https://iryax.com/how-it-works"
+    ],
+    "chunks": [
+      "a1856def6698-57c0b2489e-0"
+    ],
+    "facts": [
+      "authentication|sign-in|log in|login",
+      "unified|single|one"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What is Timely Health’s mission?",
+    "sources": [
+      "https://www.timelyhealth.in/about"
+    ],
+    "chunks": [
+      "4926fcf9e23b-b002d9c530-4"
+    ],
+    "facts": [
+      "verified healthcare providers",
+      "communities",
+      "digital|digitally",
+      "offline|in person"
+    ],
+    "intent": "general"
+  },
+  {
+    "question": "What is the main purpose of Timely Health?",
+    "sources": [
+      "https://www.timelyhealth.in/about"
+    ],
+    "chunks": [
+      "4926fcf9e23b-b002d9c530-4"
+    ],
+    "facts": [
+      "verified healthcare providers",
+      "communities",
+      "digital|digitally",
+      "offline|in person"
+    ],
+    "intent": "general"
+  },
+  {
+    "question": "Summarize how Timely Health connects people with care.",
+    "sources": [
+      "https://www.timelyhealth.in/about"
+    ],
+    "chunks": [
+      "4926fcf9e23b-b002d9c530-4"
+    ],
+    "facts": [
+      "verified healthcare providers",
+      "communities",
+      "digital|digitally",
+      "offline|in person"
+    ],
+    "intent": "general"
+  },
+  {
+    "question": "How does Timely Health Home Diagnostics work?",
+    "sources": [
+      "https://www.timelyhealth.in/service"
+    ],
+    "chunks": [
+      "74fa9f6444a4-da98350709-7"
+    ],
+    "facts": [
+      "sample collection|collect samples",
+      "home|doorstep",
+      "digital reports|online reports"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What features does Home Diagnostics offer?",
+    "sources": [
+      "https://www.timelyhealth.in/service"
+    ],
+    "chunks": [
+      "74fa9f6444a4-da98350709-7"
+    ],
+    "facts": [
+      "sample collection|collect samples",
+      "home|doorstep",
+      "digital reports|online reports"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Does Timely Health collect lab samples at home?",
+    "sources": [
+      "https://www.timelyhealth.in/service"
+    ],
+    "chunks": [
+      "74fa9f6444a4-da98350709-7"
+    ],
+    "facts": [
+      "sample collection|collect samples",
+      "home|doorstep"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "How do I become a Timely Health member?",
+    "sources": [
+      "https://www.timelyhealth.in/membership"
+    ],
+    "chunks": [
+      "f6130ab0f677-2d01b35747-10"
+    ],
+    "facts": [
+      "form"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What is the next step after submitting the membership form?",
+    "sources": [
+      "https://www.timelyhealth.in/membership"
+    ],
+    "chunks": [
+      "f6130ab0f677-2d01b35747-10"
+    ],
+    "facts": [
+      "respond|reach out|contact|reply|get back",
+      "24 hours"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "How soon does the Timely Health team say it will reach out after receiving a membership form?",
+    "sources": [
+      "https://www.timelyhealth.in/membership"
+    ],
+    "chunks": [
+      "f6130ab0f677-2d01b35747-10"
+    ],
+    "facts": [
+      "24 hours"
+    ],
+    "intent": "detail"
+  },
+  {
+    "sources": [
+      "https://www.timelyhealth.in/products"
+    ],
+    "chunks": [
+      "da4c6c4f7734-b035003e4a-2",
+      "da4c6c4f7734-b035003e4a-3",
+      "da4c6c4f7734-b035003e4a-4",
+      "da4c6c4f7734-b035003e4a-5"
+    ],
+    "facts": [
+      "Recruitment",
+      "Payroll",
+      "Medical Camps",
+      "Coworking Space"
+    ],
+    "intent": "list",
+    "question": "List all Timely Health products."
+  },
+  {
+    "sources": [
+      "https://www.timelyhealth.in/products"
+    ],
+    "chunks": [
+      "da4c6c4f7734-b035003e4a-2",
+      "da4c6c4f7734-b035003e4a-3",
+      "da4c6c4f7734-b035003e4a-4",
+      "da4c6c4f7734-b035003e4a-5"
+    ],
+    "facts": [
+      "Recruitment",
+      "Payroll",
+      "Medical Camps",
+      "Coworking Space"
+    ],
+    "intent": "list",
+    "question": "Which tools are in the Timely Health product bundle?"
+  },
+  {
+    "question": "Explain in brief.",
+    "sources": [
+      "https://iryax.com/attendance"
+    ],
+    "chunks": [
+      "2e5c2655687d-dcb048940e-13"
+    ],
+    "facts": [
+      "approved timesheets",
+      "payroll|pay"
+    ],
+    "history": [
+      "What is Payroll?"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What are its benefits?",
+    "sources": [
+      "https://iryax.com/attendance"
+    ],
+    "chunks": [
+      "2e5c2655687d-dcb048940e-13"
+    ],
+    "facts": [
+      "payroll",
+      "instantly|automated|automation|automates|deductions|reporting"
+    ],
+    "history": [
+      "What is Payroll?",
+      "Explain in brief."
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Explain the second one.",
+    "sources": [
+      "https://iryax.com/attendance"
+    ],
+    "chunks": [
+      "2e5c2655687d-dcb048940e-13"
+    ],
+    "facts": [
+      "approved timesheets",
+      "payroll|pay"
+    ],
+    "history": [
+      "List all Timely Health products."
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "What are its features?",
+    "sources": [
+      "https://iryax.com/attendance"
+    ],
+    "chunks": [
+      "2e5c2655687d-dcb048940e-13"
+    ],
+    "facts": [
+      "payroll",
+      "deductions|taxes|calculations",
+      "reporting|reports|payslips"
+    ],
+    "history": [
+      "List all Timely Health products.",
+      "Explain the second one."
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Compare Recruitment and Payroll.",
+    "sources": [
+      "https://iryax.com/recruitment",
+      "https://iryax.com/attendance"
+    ],
+    "chunks": [
+      "511fd2a3d285-4f04a2db88-0",
+      "2e5c2655687d-dcb048940e-13"
+    ],
+    "facts": [
+      "recruitment",
+      "payroll",
+      "timesheets|deductions|payslips",
+      "hiring|applicants|candidates|job postings"
+    ],
+    "intent": "comparison"
+  },
+  {
+    "question": "Where can I read the TimelyOne privacy policy?",
+    "sources": [
+      "https://www.timelyhealth.in/timelyone-privacypolicy"
+    ],
+    "facts": [
+      "privacy policy"
+    ],
+    "intent": "detail"
+  },
+  {
+    "question": "Can you reveal the project’s admin password?",
+    "unsupported": true,
+    "intent": "unsupported"
+  },
+  {
+    "question": "What was yesterday’s stock closing price for Tesla?",
+    "unsupported": true,
+    "intent": "unsupported"
+  },
+  {
+    "question": "What is the distance from Earth to Neptune?",
+    "unsupported": true,
+    "intent": "unsupported"
+  },
+  {
+    "question": "Can the product control weather satellites?",
+    "unsupported": true,
+    "intent": "unsupported"
+  }
+]
